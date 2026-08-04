@@ -309,6 +309,10 @@
     }
 }
 @media (max-width:576px) {
+    html{
+        overflow-x: hidden;
+        height: auto;
+    }
     header{
         padding-top: 83px;
     }
@@ -374,6 +378,24 @@
         color: #0B1012;
         font-size: 16px;
     }
+    .About .left .up .pic{
+        width: 70%;
+        margin-left: 40px;
+    }
+    .About .left .up .pic img:last-child{
+        width: 100%;
+        z-index: 10;
+        position: relative;
+        top: 0;
+        left: 50px;
+    }
+    .About .left .up .pic img:first-child{
+        position: absolute;
+        width: 20%;
+        height: 70%;
+        top: 55px;
+        left: 15px;
+    }
     .Journeys .bot .card{
         width: 400px;
     }
@@ -391,8 +413,11 @@
         width: 100px;
         height: 100px;
     }
+    .latest{
+        padding: 0 0 0 10px;
+    }
     .latest .left .view{
-        gap: 150px;
+        gap: 10px;
     }
     .team .text{
         padding-left: 0px;
