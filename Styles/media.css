@@ -1,0 +1,493 @@
+@media (max-width:1200px) {
+    nav {
+    padding: 22px 0 10px;
+     }
+    nav .icon{ 
+        display: none;
+    }
+    .menu{
+        right: -150%;
+    }
+    .Game .right{
+        display: none;
+    }
+    .Game .left .text1 span,
+    .Game .left .text2 span,
+    .Game .left .text3 span{
+        font-size: 100px;
+    }
+    .Game .left .text1 span:last-child{
+        font-size: 40px;
+    }
+    .Game .left .text1 span:first-child{
+        font-size: 100px;
+    }
+    .Game .left .text1 img{
+        padding-top: 0px;
+    }
+    .Game .left .text2,
+    .Game .left .text3 {
+    margin-top: -30px;
+    }
+    .Game .left .text5{
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    .About{
+        margin-top: 150px;
+        gap: 200px;
+    }
+    .About .left .up .first,
+    .About .left .up .second,
+    .About .left .down{
+        display: none;
+    }
+    .About .left .up{
+        position: relative;
+        margin-left: -100px;
+    }
+    .latest .right{
+        display: none;
+    }
+    .latest .left .top span:last-child{
+        font-size: 30px;
+    }
+    .latest .left .slider{
+        width: 100%;
+    }
+    .latest .left .top{
+        padding-left: 40px;
+    }
+    .latest .left .view .arrows{
+        padding-left: 20px;
+    }
+    .Journeys .bot{
+        grid-template-columns: repeat(2 , 1fr);
+    }
+    .Journeys .bot .card{
+        width: 500px;
+    }
+    .team .container img.image{
+        display: none;
+    }
+    .team .container .slider-1{
+        width: 100%;
+    }
+    .team .container .slider-1 .slick-slide {
+        padding: 0 20px;
+    }
+    .team .container .slider-1 .slick-track{
+        margin: 0;
+    }
+    .team .container .slider-1 .card .text-1{
+        left: 20px;
+    }
+    .plane{
+        margin: 100px 0;
+        gap: 90px;
+    }
+    .plane .right h3{
+        font-size: 45px;
+    }
+    .plane .image{
+        display: none;
+    }
+    .news .top .text h2{
+        font-size: 30px;
+    }
+    .geek .slider-2{
+        width: 80%;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+    .callus .top img{
+        display: none;
+    }
+    .callus .top{
+        margin: 0;
+    }
+    .callus .bot{
+        width: 100%;
+        justify-content: space-between;
+        gap: 0;
+    }
+    footer .container{
+    padding: 50px 0 50px 10px;   
+    }
+        
+}
+@media (max-width:992px) {
+    .Game .left .text1 span:last-child{
+        font-size: 35px;
+    }
+    .About{
+        flex-direction: column;
+    }
+    .About .right{
+        padding-left: 100px;
+        gap: 10px;
+        padding-bottom: 100px;
+    }
+    .About .right img{
+        display: none;
+    }
+    .latest{
+        margin-top: 0;
+    }
+    .Journeys .bot .card{
+        width: 350px;
+    }
+    .news .bot{
+        grid-template-columns: repeat(2 , 1fr);
+    }
+    .news .top{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 20px;
+        width: 100%;
+        padding-left: 120px;
+    }
+}
+@media (max-width:768px) {
+    .team .container .slider-1 .slick-slide {
+        padding: 0 10px;
+    }
+    .team .container .slider-1 .card .text-1{
+        left: 10px;
+    }
+    .team .container .slider-1 .card .cardImg{
+        width: 100%;
+    }
+    .Game .right{
+        display: block;
+        margin-left: 0;
+    }
+    .Game .right img:first-child{
+        display: none;
+    }
+    .Game .right img:last-child{
+        position: relative;
+        right: 100px;
+        top: -125px;
+        width: 200px;
+        height: 200px;
+    }
+    .Game{
+        padding-left: 20px;
+    }
+    .Game .left .text1 span,
+    .Game .left .text2 span,
+    .Game .left .text3 span{
+        font-size: 30px;
+    }
+    .Game .left .text1 span:last-child{
+        font-size: 20px;
+        padding-top: 20px;
+    }
+    .Game .left .text1 span:first-child{
+        font-size: 30px;
+    }
+    .Game .left .text1 img{
+        padding-top: 0px;
+        width: 50px;
+        height: 50px;
+    }
+    .Game .left .text2,
+    .Game .left .text3 {
+        margin-top: 0px;
+    }
+    .Game .left .text5{
+        flex-direction: column;
+        gap: 25px;
+        align-items: flex-start;
+    }
+    .Game .left .text3 .box .one{
+        width: 70px;
+        height: 70px;
+    }
+    .Game .left .text3 .box i{
+        font-size: 17px;
+    }
+    .Game .left .text3 .box img{
+        display: none; 
+    }
+    .Game .left .text4 .one span:last-child,
+    .Game .left .text4 .two span:last-child,
+    .Game .left .text4 .three span:last-child{
+        color: #0B1012;
+        font-size: 16px;
+    }
+    .About{
+        gap: 20px;
+    }
+    .Journeys .top h2{
+        font-size: 25px;
+    }
+    .Journeys .bot{
+         grid-template-columns: repeat(1 , 1fr);
+    }
+    .Journeys .bot .card{
+        width: 500px;
+    }
+    .bg .store button{
+        font-size: 16px;
+    }
+    .bg .store button:last-child{
+        width: 200px;
+    }
+    .bg .store{
+        width: 700px;
+    }
+    .plane .right h3{
+        font-size: 25px;
+    }
+    .plane{
+        padding-left: 100px;
+    }
+    .plane .right h3{
+        font-size: 25px;
+    }
+    .plane .left {
+        padding-right: 325px;    
+    }
+    .plane .left .card-1{
+        width: 450px;
+    }
+    .menu{
+        right: -200%;
+    }
+    .menu .left .title,
+    .menu .left .sec{
+        width: 150%;
+    }
+    .menu .right{
+        border: none;
+    }
+    .menu .right img{
+        display: none;
+    }
+    .plane{
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 375px;
+        height: 110vh;
+    }
+    .plane .right h3{
+        font-size: 30px;
+    }
+    .plane .left .card-1{
+        left: 40%;
+        top: 50%;
+        transform: translate(-50% , -50%);
+    }
+    .news .top {
+        padding-left: 0;
+    }
+    .callus .top{
+        width: 100%;
+    }
+    .callus .top .text1 span{
+        font-size: 17px;
+    }
+    .callus .top button{
+        width: 150px;
+        height: 40px;
+        font-size: 18px;
+    }
+    .callus .bot{
+        flex-direction: column;
+        gap: 50px;
+    }
+    footer .container{
+        grid-template-columns: repeat(2 , 1fr);
+        gap: 25px;
+    }
+    footer .container .text h2{
+        font-size: 20px;
+    }
+}
+@media (max-width:576px) {
+    header{
+        padding-top: 83px;
+    }
+    .menu{
+        right: -200%;
+    }
+    .Game .right{
+        display: block;
+        margin-left: 0;
+    }
+    .Game .right img:first-child{
+        display: none;
+    }
+    .Game .right img:last-child{
+        position: absolute;
+        top: -200px;
+        right: 0;
+        width: 150px;
+        height: 150px;
+    }
+    .Game{
+        padding-left: 20px;
+    }
+    .Game .left .text1 span,
+    .Game .left .text2 span,
+    .Game .left .text3 span{
+        font-size: 30px;
+    }
+    .Game .left .text1 span:last-child{
+        font-size: 20px;
+        padding-top: 20px;
+    }
+    .Game .left .text1 span:first-child{
+        font-size: 30px;
+    }
+    .Game .left .text1 img{
+        padding-top: 0px;
+        width: 50px;
+        height: 50px;
+    }
+    .Game .left .text2,
+    .Game .left .text3 {
+        margin-top: 0px;
+    }
+    .Game .left .text5{
+        flex-direction: column;
+        gap: 25px;
+        align-items: flex-start;
+    }
+    .Game .left .text3 .box .one{
+        width: 70px;
+        height: 70px;
+    }
+    .Game .left .text3 .box i{
+        font-size: 17px;
+    }
+    .Game .left .text3 .box img{
+        display: none; 
+    }
+    .Game .left .text4 .one span:last-child,
+    .Game .left .text4 .two span:last-child,
+    .Game .left .text4 .three span:last-child{
+        color: #0B1012;
+        font-size: 16px;
+    }
+    .Journeys .bot .card{
+        width: 400px;
+    }
+    .bg .store{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-right: 20px;
+        width: 500px;
+    }
+    .bg .store span{
+        white-space: nowrap;
+    }
+    .logo .card img{
+        width: 100px;
+        height: 100px;
+    }
+    .latest .left .view{
+        gap: 150px;
+    }
+    .team .text{
+        padding-left: 0px;
+    }
+    .team .best{
+        flex-direction: column;
+        margin: 50px;
+    }
+    .team .text h2{
+        font-size: 30px;
+    }
+    .About .right h2{
+        font-size: 30px;
+    }
+    .About .right{
+        padding:0;
+        margin-bottom: 50px;
+    }
+    .About .left .up{
+        position: relative;
+        margin-left: -225px;
+    }
+    .About .right .button .btn:first-child{
+        width: 150px;
+    }
+    .plane{
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: flex-end;    
+        height: 110vh;
+    }
+    .plane .right h3{
+        font-size: 30px;
+    }
+    .plane .left .card-1{
+        left: 40%;
+        top: 50%;
+        transform: translate(-50% , -50%);
+    }
+    .news{
+        padding-left: 0;
+    }
+    .news .top{
+        padding-left: 20px;
+    }
+    .news .bot{
+        grid-template-columns: repeat(1 , 1fr);
+    }
+    .news .bot .card{
+        width: 500px;
+    }
+    .news .bot .card .cardImage{
+        width: 100%;
+    }
+    .news .bot .card .cardImage .effect img{
+        width: 100%;
+    }
+    .callus .top{
+        width: 100%;
+    }
+    .callus .top .text1 span{
+        font-size: 17px;
+    }
+    .callus .top button{
+        width: 150px;
+        height: 40px;
+        font-size: 18px;
+    }
+    .callus .bot{
+        flex-direction: column;
+        gap: 50px;
+    }
+    footer .container{
+        grid-template-columns: repeat(2 , 1fr);
+        gap: 25px;
+    }
+    footer .container .text h2{
+        font-size: 20px;
+    }
+    .menu .left .title,
+    .menu .left .sec{
+        width: 150%;
+    }
+    .menu .right{
+        border: none;
+    }
+    .menu .right img{
+        display: none;
+    }
+    .About .right{
+        padding-left: 50px;
+    }
+    .bg .store span{
+        text-align: center;
+    }
+}

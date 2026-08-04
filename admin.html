@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product CRUD</title>
+    <link rel="stylesheet" href="./WOW/animate.min.css">
+    <link rel="stylesheet" href="./slick/slick.css">
+    <link rel="stylesheet" href="./slick/slick-theme.css">
+    <link rel="stylesheet" href="./Icons/css/all.min.css">
+    <link rel="stylesheet" href="./Styles/admin.css">
+    <link rel="stylesheet" href="./Styles/adminM.css">
+</head>
+<body>
+    <section class="crud">
+    <div class="crud-title">
+        <h2>Product Management</h2>
+        <p>Add New Product</p>
+    </div>
+    <form class="crud-form">
+        <div class="input-box">
+            <label>Product Image</label>
+            <input id="image" type="file" accept="image/*">
+        </div>
+        <div class="input-box">
+            <label>Product Name</label>
+            <input id="name" type="text" placeholder="Enter product name">
+        </div>
+        <div class="row">
+            <div class="input-box">
+                <label>Price</label>
+                <input id="price" type="number" placeholder="$">
+            </div>
+            <div class="input-box">
+                <label>Category</label>
+                <select id="category">
+                    <option value="Action">Action</option>
+                    <option value="Racing">Racing</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="Sport">Sport</option>
+                </select>
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="add btn">Add Product</button>
+        </div>
+    </form>
+</section>
+
+
+
+<section class="product">
+            <div class="container">
+            </div>
+</section>
+
+
+<div class="loader">
+    <div class="loader-content">
+        <div class="loader-circle">
+        </div>
+        <h2>PUBZI</h2>
+    </div>
+</div>
+
+    <script src="./Scripts/jequery.js"></script>
+    <script src="./slick/slick.min.js"></script>
+    <script src="./gsap-public/minified/gsap.min.js"></script>
+    <script src="./gsap-public/minified/ScrollTrigger.min.js"></script>
+    <script src="./WOW/WOW-master/dist/wow.min.js"></script>
+    <script src="./Scripts/admin.js"></script>
+</body>
+</html>
