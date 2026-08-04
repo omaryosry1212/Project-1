@@ -5,7 +5,7 @@
 }
 @font-face {
     font-family: 'body-font-regular';
-    src: url(../fonts/Chakra_Petch/ChakraPetch-Regular.ttf); 
+    src: url(../Fonts/Chakra_Petch/ChakraPetch-Regular.ttf); 
 }
 @font-face {
     font-family: 'body-font-bold';
@@ -13,7 +13,7 @@
 }
 @font-face {
     font-family: 'body-font-semibold';
-    src: url(../fonts/Chakra_Petch/ChakraPetch-SemiBold.ttf); 
+    src: url(../Fonts/Chakra_Petch/ChakraPetch-SemiBold.ttf); 
 }
 @font-face {
     font-family: 'heading-font-regular';
@@ -1518,9 +1518,6 @@ nav .search .circle:first-child{
 }
 .geek .slider-2{
     width: 80%;
-    max-width: 100%;
-    display: block;
-    margin: 0 auto;
 }
 .geek .slider-2 .slick-list{
     overflow: hidden;
@@ -1540,8 +1537,8 @@ nav .search .circle:first-child{
 .geek .slider-2 .card img{
     filter: grayscale(100%) brightness(0.3);
     transition: 0.5s;
-    width: 100%;
-    height: auto;
+    width: 100px;
+    height: 100px;
     display: block;
 }
 .geek .slider-2 .card img:hover{
