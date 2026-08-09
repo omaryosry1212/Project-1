@@ -57,7 +57,7 @@
         width: 100%;
     }
     .latest .left .top{
-        padding-left: 40px;
+        padding-left: 10px;
     }
     .latest .left .view .arrows{
         padding-left: 20px;
@@ -232,12 +232,20 @@
     }
     .bg .store button{
         font-size: 16px;
+        width: 100%;
     }
-    .bg .store button:last-child{
-        width: 200px;
-    }
-    .bg .store{
-        width: 700px;
+    /* .bg .store{
+        width: 350px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        z-index: 5000 !important;
+    } */
+    .bg .store div{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
     }
     .plane .right h3{
         font-size: 25px;
@@ -309,15 +317,42 @@
     }
 }
 @media (max-width:576px) {
-    html{
+    html,body{
         overflow-x: hidden;
-        height: auto;
+        width: 100% !important;
+    }
+    nav, .left, .up, .bot, .text1, .text4, .card{
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+    } 
+    .left, .right, .up, nav, [class*='flex'],[class*='grid']{
+        display: flex !important;
+        flex-wrap: wrap !important;
+        flex-direction: column !important;
+        gap: 20px;
+    }
+    .latest .right{
+        display: none !important;
+    }
+    .Journeys{
+        margin: 10px 10px 0;
+    }
+    .Journeys .bot .card:nth-child(6) img{
+        padding: 0;
+        width: 100%;
+        height: 100%;
     }
     header{
-        padding-top: 83px;
+        padding-top: 145px;
     }
     .menu{
         right: -200%;
+    }
+    .Game .left{
+        padding: 0;
+        gap: 0;
     }
     .Game .right{
         display: block;
@@ -328,10 +363,10 @@
     }
     .Game .right img:last-child{
         position: absolute;
-        top: -200px;
+        top: -175px;
         right: 0;
-        width: 150px;
-        height: 150px;
+        width: 125px;
+        height: 125px;
     }
     .Game{
         padding-left: 20px;
@@ -378,6 +413,9 @@
         color: #0B1012;
         font-size: 16px;
     }
+    .Game .left .text4{
+        gap: 10px;
+    }
     .About .left .up .pic{
         width: 70%;
         margin-left: 40px;
@@ -400,11 +438,13 @@
         width: 400px;
     }
     .bg .store{
+        width: 350px ;
+        display: flex ;
         flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding-right: 20px;
-        width: 500px;
+        align-items: center ;
+        justify-content: center ;
+        gap: 10px ;
+        z-index: 5000 ;
     }
     .bg .store span{
         white-space: nowrap;
@@ -433,7 +473,8 @@
         font-size: 30px;
     }
     .About .right{
-        padding:0;
+        padding: 0;
+        padding-left: 10px;
         margin-bottom: 50px;
     }
     .About .left .up{
@@ -447,7 +488,7 @@
         flex-direction: column-reverse;
         align-items: center;
         justify-content: flex-end;    
-        height: 110vh;
+        height: 100vh;
     }
     .plane .right h3{
         font-size: 30px;
@@ -456,8 +497,11 @@
         left: 40%;
         top: 50%;
         transform: translate(-50% , -50%);
+        width: 350px;
+        height: 750px;
     }
     .news{
+        margin-top: 250px;
         padding-left: 0;
     }
     .news .top{
@@ -507,10 +551,11 @@
     .menu .right img{
         display: none;
     }
-    .About .right{
-        padding-left: 50px;
-    }
     .bg .store span{
         text-align: center;
+    }
+    .slick-slider, .slick-list, .slick-track, .slick-slide{
+        width: 100% !important;
+        max-width: 100% !important;
     }
 }

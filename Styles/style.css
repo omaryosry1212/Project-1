@@ -51,7 +51,7 @@ html{
 body{
     background: var(--dark-color);
     overflow-x:hidden;
-    width: 100%;
+    width: 100% !important;
 }
 .circle{
     border-radius: 50%;
@@ -973,7 +973,7 @@ nav .search .circle:first-child{
     right: 0;
     width: 186px;
     background: linear-gradient(to left , #0d1020 , transparent);
-    z-index: 5;
+    z-index: 1;
 }
 .overlay::after{
     position: absolute;
@@ -983,7 +983,7 @@ nav .search .circle:first-child{
     left: 0;
     width: 186px;
     background: linear-gradient(to right , #0d1020 , transparent);
-    z-index: 5;
+    z-index: 1;
 }
 .track-1,
 .track-2{
