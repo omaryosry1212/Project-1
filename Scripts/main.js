@@ -1,9 +1,12 @@
-function initSlickSliders() {
-  $('.slider, .slider-1, .slider-2').each(function () {
-    if ($(this).hasClass('slick-initialized')) {
-      $(this).slick('unslick');
-    }
-  });
+// function initSlickSliders() {
+//   $('.slider, .slider-1, .slider-2').each(function () {
+//     if ($(this).hasClass('slick-initialized')) {
+//       $(this).slick('unslick');
+//     }
+//   });
+$(document).ready(function () {
+  initSlickSliders();
+});
 
   $('.slider').slick({
     slidesToShow: 2,
@@ -57,11 +60,8 @@ function initSlickSliders() {
       { breakpoint: 576, settings: { slidesToShow: 1 } }
     ]
   });
-}
 
-$(document).ready(function () {
-  initSlickSliders();
-});
+
 
 
 
